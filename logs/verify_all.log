@@ -1,0 +1,28 @@
+[1/4] Verifying Prime-Quotient Hall Criterion & exact matchings (Hopcroft-Karp)...
+  PASS (n= 25, m= 100, H= 185): min_out=1.0532, max_in=0.9988, exact prime-quotient matching=25/25
+  PASS (n= 40, m= 200, H= 330): min_out=1.1014, max_in=0.9991, exact prime-quotient matching=40/40
+  PASS (n= 60, m= 450, H= 625): min_out=1.1169, max_in=0.9997, exact prime-quotient matching=60/60
+  PASS (n=100, m= 900, H=1050): min_out=1.1766, max_in=0.9999, exact prime-quotient matching=100/100
+  PASS (n=120, m=2000, H=1500): min_out=1.1577, max_in=1.0000, exact prime-quotient matching=120/120
+  PASS Discrete Bathtub Lemma on all 420 integers in (175, 595] and matching 80/80
+  PASS Negative control (n=28, m=421828, H=65): max matching=27/28 < 28, min_out=0.0000 < 1
+[2/4] Verifying Theorem 1 curve h*(a) (composite Simpson + bisection)...
+  a= 0.010: h*(a) = 0.18398061
+  a= 0.100: h*(a) = 0.40746567
+  a= 0.400: h*(a) = 0.60951626
+  a= 1.000: h*(a) = 0.74719246
+  a=10.000: h*(a) = 0.95508445
+  a=50.000: h*(a) = 0.99022656
+  PASS asymptotics: h*(1e-5)=0.014336 vs (1e-5)^(1/e)=0.014474; h*(100)=0.995057 vs 1-1/200=0.995000
+[3/4] Verifying Theorem 3 (discrete Psi(x,y) scan + discrete saddle point)...
+  PASS finite exact scan (n=1500, y<=23): max (E-m)/(n log n) = 0.298546 < 1/e=0.367879 at (y=23, m=7644, E=10919)
+  PASS discrete saddle-point bounds & convexity negative control (alpha=1.5 diff=-0.1036 < 0)
+[4/4] Verifying Theorem 4 (variational 1/e barrier + non-monotone negative control)...
+  PASS step_d40          : L= 41.0000, mass= 40.0000, max s*I(s)/L = 0.358907 < 1/e
+  PASS two_step          : L= 23.6882, mass= 23.0000, max s*I(s)/L = 0.326132 < 1/e
+  PASS exp_0.2           : L=  5.5166, mass=  5.0000, max s*I(s)/L = 0.255123 < 1/e
+  PASS power_p2          : L=  8.9690, mass=  8.5714, max s*I(s)/L = 0.235428 < 1/e
+  PASS turturean         : L=  7.2267, mass=  6.8223, max s*I(s)/L = 0.270300 < 1/e
+  PASS singular_L_eq_phi0: L=  1.0000, mass=  0.0532, max s*I(s)/L = 0.014004 < 1/e
+  PASS Negative control (non-monotone 1_[10,20]): L=11.0000, 10*I(10)/L = 0.630134 >> 1/e=0.367879
+ALL VERIFICATION CHECKS PASSED (verify_all.py).
